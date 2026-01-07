@@ -1,0 +1,39 @@
+/* 1. General Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Hover Effects (Feature Requirement) */
+.blog-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-10px); /* Moves the card up slightly */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2) !important; /* Adds a deeper shadow */
+    border-color: #007bff;
+}
+
+/* 3. Animations (Feature Requirement) */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 1.5s ease-out;
+}
+
+/* 4. Media Queries (Challenge & Solution Requirement) */
+/* Solution: On screens smaller than 768px (tablets/phones), 
+   we reduce the padding to make better use of space. */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    
+    h1 {
+        font-size: 1.5rem; /* Smaller text on mobile */
+    }
+}
